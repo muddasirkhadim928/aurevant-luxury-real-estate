@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enquire — Aurevant</title>
+  <meta name="description" content="Request confidential floorplate dossiers or schedule a private twilight viewing with Aurevant Private Advisory.">
+  <link rel="preload" href="https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="page-shell">
+  <header class="nav site-nav">
+    <a class="wordmark" href="/">AUREVANT</a>
+
+    <nav class="nav-pills" aria-label="Primary">
+      <a class="nav-link" href="/">Home</a>
+      <a class="nav-link" href="the-firm.html">The Firm</a>
+      <a class="nav-link" href="skyline-homes.html">Skyline Homes</a>
+      <a class="nav-link" href="talk-to-us.html">Talk To Us</a>
+    </nav>
+
+    <div class="nav-right">
+      <div class="lang-wrap">
+        <button class="nav-lang" type="button" data-lang-toggle aria-expanded="false" aria-label="Select language">
+          <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5"></circle>
+            <line x1="2.5" y1="12" x2="21.5" y2="12"></line>
+            <ellipse cx="12" cy="12" rx="4.2" ry="9.5"></ellipse>
+          </svg>
+          <span data-lang-label>Eng</span>
+        </button>
+        <div class="lang-menu" data-lang-menu role="menu">
+          <button class="lang-option is-selected" type="button" data-lang-code="Eng" role="menuitem">English <span>EN</span></button>
+          <button class="lang-option" type="button" data-lang-code="繁中" role="menuitem">繁體中文 <span>HK</span></button>
+          <button class="lang-option" type="button" data-lang-code="Fr" role="menuitem">Français <span>FR</span></button>
+          <button class="lang-option" type="button" data-lang-code="日本語" role="menuitem">日本語 <span>JP</span></button>
+        </div>
+      </div>
+      <a class="btn-enquire" href="enquire.html" aria-current="page">Enquire</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_063048_97fd9a70-adbe-46bd-bfce-ec1004f6c7d8.png&w=2000&q=85" alt="Black lacquer private residence doors">
+        <div class="page-hero-scrim"></div>
+      </div>
+      <div class="container">
+        <div class="page-hero-content">
+          <p class="eyebrow">Private Registration</p>
+          <h1 class="display-title">Claim your private viewing.</h1>
+          <p class="section-lead">
+            Select your preferred residence and viewing format to receive the complete architectural dossier, floorplate CAD set, and confidential arrival instructions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <div class="split-grid" style="align-items: start;">
+          <div class="col-8 reveal">
+            <div class="form-card">
+              <form id="enquiryForm" class="form-grid">
+                <div class="field field-full">
+                  <label for="residenceSelect">Selected Residence</label>
+                  <select id="residenceSelect" name="residence">
+                    <option value="crown-88">The Crown 88 — $42,800,000 (Level 88)</option>
+                    <option value="meridian-79">Meridian Duplex 79 — $29,500,000 (Levels 79–80)</option>
+                    <option value="vesper-74">Vesper Suite 74 — $24,200,000 (Level 74)</option>
+                    <option value="apex-85">The Apex Observatory — $36,900,000 (Level 85)</option>
+                    <option value="solstice-66">Solstice Residence 66 — $18,600,000 (Level 66)</option>
+                    <option value="nocturne-91">Nocturne Sky Villa — $54,000,000 (Level 91)</option>
+                  </select>
+                </div>
+
+                <div class="field field-full">
+                  <label>Preferred Viewing Format</label>
+                  <div class="mode-selector">
+                    <label class="mode-option">
+                      <input type="radio" name="viewingMode" value="Private Twilight Walkthrough" checked>
+                      <span class="mode-label">
+                        <strong>In-Person Twilight</strong>
+                        <span>Chauffeur or valet arrival</span>
+                      </span>
+                    </label>
+                    <label class="mode-option">
+                      <input type="radio" name="viewingMode" value="Live 4K Virtual Tour">
+                      <span class="mode-label">
+                        <strong>Live Aerial &amp; 4K</strong>
+                        <span>Guided remote broadcast</span>
+                      </span>
+                    </label>
+                    <label class="mode-option">
+                      <input type="radio" name="viewingMode" value="Family Office Briefing">
+                      <span class="mode-label">
+                        <strong>Advisory Briefing</strong>
+                        <span>Dossier + NDA review</span>
+                      </span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="enqName">Full Name</label>
+                  <input id="enqName" type="text" placeholder="Alexander Chen" required>
+                </div>
+                <div class="field">
+                  <label for="enqEmail">Email Address</label>
+                  <input id="enqEmail" type="email" placeholder="a.chen@domain.com" required>
+                </div>
+                <div class="field">
+                  <label for="enqPhone">Direct Telephone / WhatsApp</label>
+                  <input id="enqPhone" type="tel" placeholder="+852 9000 0000">
+                </div>
+                <div class="field">
+                  <label for="enqDate">Preferred Date</label>
+                  <input id="enqDate" type="date">
+                </div>
+                <div class="field">
+                  <label for="enqWindow">Preferred Time Window</label>
+                  <select id="enqWindow">
+                    <option>Evening Twilight (18:30 – 20:30)</option>
+                    <option>Night Skyline (20:30 – 22:00)</option>
+                    <option>Late Afternoon (15:30 – 17:30)</option>
+                    <option>Flexible — Advise Best Weather</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="enqProfile">Acquisition Profile</label>
+                  <select id="enqProfile">
+                    <option>Private Principal</option>
+                    <option>Family Office / Trust</option>
+                    <option>Retained Buyer's Advisor</option>
+                    <option>Corporate Residence</option>
+                  </select>
+                </div>
+                <div class="field field-full">
+                  <label for="enqNotes">Specific Requests</label>
+                  <textarea id="enqNotes" placeholder="Helipad transfer, NDA prior to naming, art-vault specifications, or interior architect attendance."></textarea>
+                </div>
+
+                <div class="field-full cta-row" style="margin-top: 8px; justify-content: space-between;">
+                  <span style="font-size: 12px; color: var(--text-subtle);">Handled under strict client confidentiality.</span>
+                  <button class="cta-primary" type="submit">Confirm Private Request</button>
+                </div>
+              </form>
+
+              <div class="form-success" id="enquirySuccess" role="status" aria-live="polite">
+                <h3>Private viewing request registered.</h3>
+                <p id="enquirySuccessText"></p>
+                <span class="form-ref" id="enquiryRef">Reference AVR-000000</span>
+                <div class="cta-row" style="margin-top: 22px;">
+                  <a class="cta-ghost" href="skyline-homes.html">Return To Skyline Homes</a>
+                  <a class="cta-primary" href="/">Back To Summit Hero</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="col-4 reveal">
+            <div class="residence-card" style="position: sticky; top: 108px;">
+              <div class="residence-card-media">
+                <img id="summaryImg" src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_063055_ee1debcd-d200-484f-b94f-fad6dcffd4eb.png&w=2000&q=85" alt="Selected residence preview">
+                <span class="residence-badge is-available">Selected Dossier</span>
+              </div>
+              <div class="residence-card-body">
+                <span class="residence-loc" id="summaryLoc">Central Harbourfront · Level 88</span>
+                <h2 class="residence-name" id="summaryName">The Crown 88</h2>
+                <p class="residence-desc" id="summaryArea" style="margin-bottom: 14px;">9,420 sq ft · 5 Beds · 6.5 Baths</p>
+                <div style="padding-top: 16px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: baseline;">
+                  <span class="spec-k" style="margin: 0;">Guide Price</span>
+                  <span class="residence-price" id="summaryPrice">$42,800,000</span>
+                </div>
+                <div style="margin-top: 20px; padding: 14px; border-radius: 12px; background: rgba(255,255,255,0.03); border: 1px solid var(--border);">
+                  <span class="spec-k" style="color: var(--btn); margin-bottom: 6px;">Included In Dossier</span>
+                  <p class="card-body" style="font-size: 13px;">Full-scale CAD floorplates, acoustic certification report, service charge schedule, and evening solar orientation study.</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="footer-brand" href="/">AUREVANT</a>
+          <p class="footer-tagline">Harbour-view penthouses above a city that never sleeps. Private acquisition advisory across Hong Kong, London, Singapore, and New York.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="the-firm.html">The Firm</a></li>
+            <li><a href="skyline-homes.html">Skyline Homes</a></li>
+            <li><a href="talk-to-us.html">Talk To Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Private Client</h4>
+          <ul>
+            <li><a href="enquire.html">Request Viewing</a></li>
+            <li><a href="enquire.html?residence=crown-88">The Crown 88</a></li>
+            <li><a href="enquire.html?residence=meridian-79">Meridian Duplex 79</a></li>
+            <li><a href="enquire.html?residence=apex-85">The Apex Observatory</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Flagship Salon</h4>
+          <ul>
+            <li><a href="talk-to-us.html">Level 62, Harbour Exchange</a></li>
+            <li><a href="tel:+85228109400">+852 2810 9400</a></li>
+            <li><a href="mailto:private@aurevant.com">private@aurevant.com</a></li>
+            <li><a href="talk-to-us.html">By Appointment Only</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Aurevant Private Residences. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="talk-to-us.html">Privacy &amp; Discretion</a>
+          <a href="talk-to-us.html">Advisory Terms</a>
+          <a href="enquire.html">Client Dossier</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

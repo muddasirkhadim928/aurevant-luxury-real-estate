@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurevant — Claim Your Summit</title>
+  <meta name="description" content="Aurevant: harbour-view penthouses above a city that never sleeps. Claim your summit.">
+  <link rel="preload" href="https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="is-intro-locked">
+  <main class="hero intro" id="hero">
+    <!-- 16:9 covering stage, centred both ways -->
+    <div class="stage" id="stage">
+      <!-- 1. Back layer: sky still, dual crossfading rain videos, top shade -->
+      <div class="layer layer-back" id="layerBack">
+        <img
+          id="imgBack"
+          class="layer-media"
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_063251_24fbd7cc-00df-49ec-8fbf-d8a0349b1e98.png&w=2000&q=85"
+          alt=""
+          decoding="async"
+          fetchpriority="high"
+        >
+        <video
+          id="rainA"
+          class="layer-media rain-video"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261117_063703_04e54df7-2236-4dff-b95b-a9a34c1f78ec.mp4"
+          muted
+          playsinline
+          preload="auto"
+          aria-hidden="true"
+        ></video>
+        <video
+          id="rainB"
+          class="layer-media rain-video"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261117_063703_04e54df7-2236-4dff-b95b-a9a34c1f78ec.mp4"
+          muted
+          playsinline
+          preload="auto"
+          aria-hidden="true"
+        ></video>
+        <div class="top-shade" id="topShade" aria-hidden="true"></div>
+      </div>
+
+      <!-- 2. Headline block: sits between back and mid layers -->
+      <div class="headline" id="headline">
+        <div class="headline-inner" id="headlineInner">
+          <span class="kicker" id="kicker" aria-hidden="true">Claim Your</span>
+          <h1 class="word" id="word" aria-label="Claim Your Summit"><span class="letter" aria-hidden="true">S</span><span class="letter" aria-hidden="true">u</span><span class="letter" aria-hidden="true">m</span><span class="letter" aria-hidden="true">m</span><span class="letter" aria-hidden="true">i</span><span class="letter" aria-hidden="true">t</span><span class="baseline-probe" id="baselineProbe" aria-hidden="true"></span></h1>
+        </div>
+      </div>
+
+      <!-- 3. Mid layer: neon harbour skyline -->
+      <div class="layer layer-mid" id="layerMid">
+        <img
+          id="imgMid"
+          class="layer-media"
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_063252_b9f2fecf-9be0-485f-842f-3aa6bbc251f2.png&w=2000&q=85"
+          alt="Neon harbour skyline at night in the rain"
+          decoding="async"
+          fetchpriority="high"
+        >
+      </div>
+
+      <!-- 4. Front layer: tinted glass panel behind the cut-out man & balcony -->
+      <div class="layer layer-front" id="layerFront">
+        <div class="glass-tint" aria-hidden="true"></div>
+        <img
+          id="imgFront"
+          class="layer-media"
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_063151_7804d758-a2eb-4499-9b56-8f493edbb206.png&w=2000&q=85"
+          alt="Man in a dark coat standing at a glass balcony railing overlooking the harbour"
+          decoding="async"
+          fetchpriority="high"
+        >
+      </div>
+    </div>
+
+    <!-- Opening layers (above the stage) -->
+    <div class="opening" id="opening" aria-hidden="true">
+      <img
+        id="imgAerial"
+        class="opening-media"
+        src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_063055_ee1debcd-d200-484f-b94f-fad6dcffd4eb.png&w=2000&q=85"
+        alt=""
+        decoding="async"
+        fetchpriority="high"
+      >
+      <video
+        id="tiltVideo"
+        class="opening-media tilt-video"
+        src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261117_063355_a600befc-45d6-4a32-9db6-9d6565a89609.mp4"
+        muted
+        playsinline
+        preload="auto"
+      ></video>
+    </div>
+
+    <div class="doors" id="doors" aria-hidden="true">
+      <div class="door door-left" id="doorLeft"></div>
+      <div class="door door-right" id="doorRight"></div>
+    </div>
+
+    <!-- Nav pinned to the viewport, not the stage -->
+    <header class="nav" id="nav">
+      <a class="wordmark" href="/">AUREVANT</a>
+
+      <nav class="nav-pills" aria-label="Primary">
+        <a class="nav-link is-active" href="/" aria-current="page">Home</a>
+        <a class="nav-link" href="the-firm.html">The Firm</a>
+        <a class="nav-link" href="skyline-homes.html">Skyline Homes</a>
+        <a class="nav-link" href="talk-to-us.html">Talk To Us</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-wrap">
+          <button class="nav-lang" type="button" data-lang-toggle aria-expanded="false" aria-label="Select language">
+            <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5"></circle>
+              <line x1="2.5" y1="12" x2="21.5" y2="12"></line>
+              <ellipse cx="12" cy="12" rx="4.2" ry="9.5"></ellipse>
+            </svg>
+            <span data-lang-label>Eng</span>
+          </button>
+          <div class="lang-menu" data-lang-menu role="menu">
+            <button class="lang-option is-selected" type="button" data-lang-code="Eng" role="menuitem">English <span>EN</span></button>
+            <button class="lang-option" type="button" data-lang-code="繁中" role="menuitem">繁體中文 <span>HK</span></button>
+            <button class="lang-option" type="button" data-lang-code="Fr" role="menuitem">Français <span>FR</span></button>
+            <button class="lang-option" type="button" data-lang-code="日本語" role="menuitem">日本語 <span>JP</span></button>
+          </div>
+        </div>
+        <a class="btn-enquire" href="enquire.html">Enquire</a>
+      </div>
+    </header>
+
+    <a class="hero-scroll-cue" id="scrollCue" href="#collection" aria-label="Explore residences below">
+      <span>Scroll</span>
+      <span class="hero-scroll-line" aria-hidden="true"></span>
+    </a>
+  </main>
+
+  <!-- Below-the-fold editorial showcase -->
+  <section class="band band-elevated" id="collection">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-header-copy">
+          <p class="eyebrow">Signature Collection</p>
+          <h2 class="section-title">Penthouses suspended above the harbour line.</h2>
+          <p class="section-lead">
+            Six private sky residences shaped by low-iron panoramic glazing, fluted black lacquer thresholds, and uninterrupted storm-to-dawn horizons across the strait.
+          </p>
+        </div>
+        <a class="text-link" href="skyline-homes.html">View All Residences →</a>
+      </div>
+
+      <div class="cards-grid-3">
+        <article class="residence-card reveal">
+          <div class="residence-card-media">
+            <img src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_063055_ee1debcd-d200-484f-b94f-fad6dcffd4eb.png&w=2000&q=85" alt="The Crown 88 rooftop infinity pool at night" loading="lazy">
+            <span class="residence-badge is-available">Available</span>
+          </div>
+          <div class="residence-card-body">
+            <span class="residence-loc">Central Harbourfront · Level 88</span>
+            <h3 class="residence-name">The Crown 88</h3>
+            <p class="residence-desc">Full-floor triplex crown anchored by a 22-metre infinity pool terrace and direct private sky-lobby lift arrival.</p>
+            <div class="residence-specs">
+              <div><span class="spec-k">Interior</span><span class="spec-v">9,420 sq ft</span></div>
+              <div><span class="spec-k">Terrace</span><span class="spec-v">2,180 sq ft</span></div>
+              <div><span class="spec-k">Layout</span><span class="spec-v">5 Beds</span></div>
+            </div>
+            <div class="residence-footer">
+              <span class="residence-price">$42,800,000</span>
+              <a class="btn-card" style="display:inline-flex;align-items:center;text-decoration:none;" href="enquire.html?residence=crown-88">Enquire</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="residence-card reveal">
+          <div class="residence-card-media">
+            <img src="assets/penthouse-living.jpg" alt="Meridian Duplex 79 double-height living room overlooking rainy skyline" loading="lazy">
+            <span class="residence-badge is-available">Available</span>
+          </div>
+          <div class="residence-card-body">
+            <span class="residence-loc">West Kowloon Pinnacle · Levels 79–80</span>
+            <h3 class="residence-name">Meridian Duplex 79</h3>
+            <p class="residence-desc">Double-height corner glass salon with smoked-oak floors, travertine gallery, and 640-bottle cellar.</p>
+            <div class="residence-specs">
+              <div><span class="spec-k">Interior</span><span class="spec-v">6,840 sq ft</span></div>
+              <div><span class="spec-k">Terrace</span><span class="spec-v">1,410 sq ft</span></div>
+              <div><span class="spec-k">Layout</span><span class="spec-v">4 Beds</span></div>
+            </div>
+            <div class="residence-footer">
+              <span class="residence-price">$29,500,000</span>
+              <a class="btn-card" style="display:inline-flex;align-items:center;text-decoration:none;" href="enquire.html?residence=meridian-79">Enquire</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="residence-card reveal">
+          <div class="residence-card-media">
+            <img src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_063048_97fd9a70-adbe-46bd-bfce-ec1004f6c7d8.png&w=2000&q=85" alt="Vesper Suite 74 black lacquer entry doors" loading="lazy">
+            <span class="residence-badge">Private Offer</span>
+          </div>
+          <div class="residence-card-body">
+            <span class="residence-loc">Admiralty Crest · Level 74</span>
+            <h3 class="residence-name">Vesper Suite 74</h3>
+            <p class="residence-desc">Sculpted for dusk quietude with monolithic basalt loggias, spa hammam, and circadian night lighting.</p>
+            <div class="residence-specs">
+              <div><span class="spec-k">Interior</span><span class="spec-v">5,360 sq ft</span></div>
+              <div><span class="spec-k">Terrace</span><span class="spec-v">920 sq ft</span></div>
+              <div><span class="spec-k">Layout</span><span class="spec-v">4 Beds</span></div>
+            </div>
+            <div class="residence-footer">
+              <span class="residence-price">$24,200,000</span>
+              <a class="btn-card" style="display:inline-flex;align-items:center;text-decoration:none;" href="enquire.html?residence=vesper-74">Enquire</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Figures -->
+  <section class="band band-tight">
+    <div class="container reveal">
+      <div class="metrics-grid">
+        <div class="metric-cell">
+          <span class="metric-num">392 m</span>
+          <span class="metric-label">Highest private residential terrace above Victoria Harbour</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-num">14</span>
+          <span class="metric-label">Bespoke sky residences curated by Aurevant Private Advisory</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-num">$2.4B</span>
+          <span class="metric-label">Discreet penthouse transactions placed across Asia &amp; Europe</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-num">24/7</span>
+          <span class="metric-label">Dedicated aviation, harbour berth &amp; residence concierge</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architectural Philosophy Split -->
+  <section class="band">
+    <div class="container">
+      <div class="split-grid">
+        <div class="col-6 reveal">
+          <div class="media-frame">
+            <img src="assets/penthouse-living.jpg" alt="Rainy harbour view from double-height Aurevant living salon" loading="lazy">
+            <div class="media-frame-caption">
+              <span>Acoustic Low-Iron Curtain Wall</span>
+              <span>Level 79 · South-East</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 reveal">
+          <p class="eyebrow">The Philosophy</p>
+          <h2 class="section-title">Stillness measured against a sleepless skyline.</h2>
+          <p class="section-lead">
+            Every Aurevant residence begins at the threshold: fluted black lacquer doors calibrated to hush the city to 24 decibels, opening onto horizons where rain, cloud, and neon become living architecture.
+          </p>
+          <div class="cta-row" style="margin-top: 32px;">
+            <a class="cta-primary" href="the-firm.html">Discover The Firm</a>
+            <a class="cta-ghost" href="talk-to-us.html">Speak With An Advisor</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three signature pillars -->
+  <section class="band band-elevated">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-header-copy">
+          <p class="eyebrow">Private Stewardship</p>
+          <h2 class="section-title">More than brokerage. Enduring architectural custody.</h2>
+        </div>
+      </div>
+      <div class="cards-grid-3">
+        <div class="glass-card reveal">
+          <span class="card-index">01</span>
+          <h3 class="card-title">Off-Market Access</h3>
+          <p class="card-body">Two-thirds of Aurevant placements never enter public portals, negotiated directly between family offices and principal architects.</p>
+        </div>
+        <div class="glass-card reveal">
+          <span class="card-index">02</span>
+          <h3 class="card-title">Acoustic &amp; Light Engineering</h3>
+          <p class="card-body">Our technical team audits wind-shear glazing, terrace drainage, and circadian lighting systems before any residence joins the portfolio.</p>
+        </div>
+        <div class="glass-card reveal">
+          <span class="card-index">03</span>
+          <h3 class="card-title">Discrete Arrival</h3>
+          <p class="card-body">From private helipad clearance to subterranean valet bays and dual-key sky lobbies, every handover preserves complete anonymity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing CTA Banner -->
+  <section class="band">
+    <div class="container reveal">
+      <div class="cta-banner">
+        <img src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261117_063055_ee1debcd-d200-484f-b94f-fad6dcffd4eb.png&w=2000&q=85" alt="" loading="lazy">
+        <div class="cta-banner-scrim"></div>
+        <div class="cta-banner-inner">
+          <p class="eyebrow">Private Viewings</p>
+          <h2 class="section-title">Arrange a nocturnal harbour walkthrough.</h2>
+          <p class="section-lead">
+            Experience the skyline after dusk when the towers ignite and the rain softens the glass. Private viewings are scheduled individually by invitation.
+          </p>
+          <div class="cta-row" style="margin-top: 30px;">
+            <a class="cta-primary" href="enquire.html">Request Private Viewing</a>
+            <a class="cta-ghost" href="skyline-homes.html">Browse Floorplates</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="footer-brand" href="/">AUREVANT</a>
+          <p class="footer-tagline">Harbour-view penthouses above a city that never sleeps. Private acquisition advisory across Hong Kong, London, Singapore, and New York.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="the-firm.html">The Firm</a></li>
+            <li><a href="skyline-homes.html">Skyline Homes</a></li>
+            <li><a href="talk-to-us.html">Talk To Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Private Client</h4>
+          <ul>
+            <li><a href="enquire.html">Request Viewing</a></li>
+            <li><a href="enquire.html?residence=crown-88">The Crown 88</a></li>
+            <li><a href="enquire.html?residence=meridian-79">Meridian Duplex 79</a></li>
+            <li><a href="enquire.html?residence=apex-85">The Apex Observatory</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Flagship Salon</h4>
+          <ul>
+            <li><a href="talk-to-us.html">Level 62, Harbour Exchange</a></li>
+            <li><a href="tel:+85228109400">+852 2810 9400</a></li>
+            <li><a href="mailto:private@aurevant.com">private@aurevant.com</a></li>
+            <li><a href="talk-to-us.html">By Appointment Only</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Aurevant Private Residences. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="talk-to-us.html">Privacy &amp; Discretion</a>
+          <a href="talk-to-us.html">Advisory Terms</a>
+          <a href="enquire.html">Client Dossier</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
